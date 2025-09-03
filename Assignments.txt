@@ -1,0 +1,39 @@
+1.
+
+Write a JavaScript program using a for loop to print numbers from 1 to 10.
+
+2.
+
+Write a JavaScript program to print all even numbers from 1 to 20 using a while loop.
+
+3.
+
+Write a JavaScript program to print the multiplication table of a given number using a for loop.
+
+4.
+
+Write a JavaScript program to find the sum of numbers from 1 to 100 using a loop.
+
+5.
+
+Write a JavaScript program that uses a for loop to count down from 10 to 1 and prints each number.
+
+6.
+
+Write a function named greet that takes a name as a parameter and logs "Hello, [name]!" to the console.
+
+7.
+
+Write a function named isEven that takes a number as an argument and returns true if the number is even, otherwise false.
+
+8.
+
+Write a function called factorial that takes a number as input and returns its factorial using a loop.
+
+9.
+
+Write a function called findMax that takes two numbers and returns the greater one.
+
+10.
+
+Write a function called isPalindrome that takes a string and returns true if it is a palindrome, otherwise false.
