@@ -27,9 +27,7 @@ var url = null;
 
 console.log(typeof(url)); // Question ?  Object => In JavaScript, typeof null returns "object" due to a historical bug 
 
-let student = {nameVar : "Arun", lastName : "Sham"};
 
-console.log(typeof(student));
 
 
 // BigIn
@@ -40,3 +38,10 @@ console.log(typeof(bigInt));
 let symbolVar = Symbol('DD'); // symbol var
 
 console.log(typeof(symbolVar));
+
+
+// non-primitive data types 
+
+let student = {nameVar : "Arun", lastName : "Sham"};
+
+console.log(typeof(student));

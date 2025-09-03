@@ -8,7 +8,7 @@ switch (choice) {
       console.log("Monday");
     }
 
-    break;
+  break;  
 
   case "tue":
     {
