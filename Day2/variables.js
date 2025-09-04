@@ -12,6 +12,8 @@ let lastName = "Dalavi"; // latest
 
 const url = "https://www.google.com";
 
+// url = "test";  // TypeError: Assignment to constant variable.
+
 console.log("var keyword use : " + firstName);
 
 console.log("let keyword use : " + lastName);
