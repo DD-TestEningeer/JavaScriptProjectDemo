@@ -36,3 +36,33 @@ for (let i = 5; i >= 1; i--) { // 5 1  i => 4 and result = 5
 }
 
 console.log("the value of 5! : " + result);
+
+
+// for in 
+
+
+const person = {
+  name: "Alice",
+  age: 30,
+  city: "New York"
+};
+
+
+
+for (let key in person) {
+  console.log(key + ": " + person[key]);
+}
+
+
+let myArray = [1,2,3,4,5];
+
+for(let num in myArray){
+
+
+  // console.log(num);
+  console.log(myArray[num]);
+
+
+}
+
+

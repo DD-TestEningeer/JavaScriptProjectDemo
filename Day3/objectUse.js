@@ -30,4 +30,4 @@ console.log(typeof(company));
 
 console.log(company);
 console.log(company.name);
-console.log(company.emp);
+console.log(company.emp.role);

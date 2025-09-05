@@ -59,5 +59,9 @@ console.log(array);
 
 const testUsernames = ["testuser1", "testuser2", "testuser3"];
 
-console.log(testUsernames);
+console.log(testUsernames.at(0));
+
+console.log(testUsernames[0]);
+
+
 
