@@ -8,15 +8,23 @@ function TestCase(name) {
 
   // saving the memory by creating single copy of function
 
-  TestCase.prototype.run = function() {
-    console.log("Running: " + this.name);
-  };
+  // TestCase.prototype.run = function() {
+  //   console.log("Running: " + this.name);
+  // };
 
 
+   function run(){
+
+    console.log("Running function......");
+   }
+
   
-  let tc1 = new TestCase("Login Test");
-  let tc2 = new TestCase("Signup Test");
+  let obj1 = new TestCase("Login Test");
+  let obj2 = new TestCase("Signup Test");
   
-  tc1.run(); // Running: Login Test
-  tc2.run(); // Running: Signup Test
+  obj1.run(); // Running: Login Test
+
+
+
+  obj2.run(); // Running: Signup Test
   

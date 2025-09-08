@@ -8,7 +8,7 @@ console.log(typeof(jsonData)); // string
 
 const jsonObj = JSON.parse(jsonData); // from string to object
 
-console.log(typeof(jsonObj)); // oject
+console.log(typeof(jsonObj)); // object
 
 console.log(jsonObj.flag);
 console.log(jsonObj.id);
